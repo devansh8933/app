@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-
 import {
   ArrowUpRight,
   Compass,
@@ -10,9 +9,7 @@ import {
   Heart,
   Camera
 } from "lucide-react";
-
 import { SERVICES } from "@/data/content";
-
 export default function ServicesSection() {
   return (
     <section
