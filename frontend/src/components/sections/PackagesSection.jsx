@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { PACKAGES_BY_CITY, PACKAGES_BY_CATEGORY } from "@/data/content";
-import { ArrowUpRight } from "lucide-react";
 
 function PackageCard({ pkg, type }) {
   return (
