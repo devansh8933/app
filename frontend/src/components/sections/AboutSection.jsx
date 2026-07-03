@@ -9,10 +9,14 @@ export default function AboutSection({ full = false }) {
         <div className="lg:col-span-5 relative">
           <div className="relative aspect-[4/5] overflow-hidden">
             <img
-              src={ABOUT_IMAGE}
-              alt="Nepal Heritage"
-              className="w-full h-full object-cover"
-            />
+  src={ABOUT_IMAGE}
+  alt="Nepal Heritage"
+  className="w-full h-full object-cover"
+  loading="lazy"
+  decoding="async"
+  width="600"
+  height="750"
+/>
             <div className="absolute -bottom-6 -right-6 hidden md:block bg-[#EAA015] text-[#1C3144] px-6 py-5">
               <p className="font-display text-3xl">10+</p>
               <p className="overline text-xs">Years of Journeys</p>
