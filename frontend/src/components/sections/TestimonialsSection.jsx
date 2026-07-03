@@ -29,11 +29,15 @@ export default function TestimonialsSection() {
                 “{t.quote}”
               </p>
               <div className="mt-8 flex items-center gap-4 pt-6 border-t border-border">
-                <img
-                  src={t.avatar}
-                  alt={t.name}
-                  className="w-14 h-14 object-cover rounded-full"
-                />
+               <img
+  src={t.avatar}
+  alt={t.name}
+  className="w-14 h-14 object-cover rounded-full"
+  loading="lazy"
+  decoding="async"
+  width="56"
+  height="56"
+/>
                 <div>
                   <p className="font-medium text-[#1C3144]">{t.name}</p>
                   <p className="text-xs text-[#4A4A4A] tracking-wide">{t.location}</p>
