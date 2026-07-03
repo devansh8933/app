@@ -1,35 +1,35 @@
 // Centralized SEO content for Nepal Trip
 // Each service & package page has UNIQUE blog content with distributed keywords.
-import hero1 from "@/assets/hero1.webp";
-import hero2 from "@/assets/hero2.webp";
-import hero3 from "@/assets/hero3.webp";
-import hero4 from "@/assets/hero4.webp";
-import hero5 from "@/assets/hero5.webp";
+import hero1 from "@/assets/hero1 (2).webp";
+import hero2 from "@/assets/hero2 (2).webp";
+import hero3 from "@/assets/hero3 (2).webp";
+import hero4 from "@/assets/hero4 (2).webp";
+import hero5 from "@/assets/hero5 (2).webp";
 export const HERO_SLIDES = [
   {
     title: "Himalayan Majesty",
     caption: "Trek the roof of the world",
-    url: hero1,
+    url: hero1 (2),
   },
   {
     title: "Kashmir, Paradise on Earth",
     caption: "Dal Lake, gardens & shikara rides",
-    url: hero2,
+    url: hero2 (2),
   },
   {
     title: "Kailash Mansarovar",
     caption: "A pilgrimage of a lifetime",
-    url: hero3,
+    url: hero3 (2),
   },
   {
     title: "Kathmandu Heritage",
     caption: "Temples, stupas & timeless streets",
-    url: hero4,
+    url: hero4 (2),
   },
   {
     title: "Pokhara Serenity",
     caption: "Phewa Lake & Annapurna views",
-    url: hero5,
+    url: hero5 (2),
   },
 ];
 
