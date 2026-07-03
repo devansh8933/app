@@ -12,7 +12,6 @@ import {
 import { SERVICES } from "@/data/content";
 
 export default function ServicesSection() {
-@@ -30,7 +39,17 @@ export default function ServicesSection() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
           {SERVICES.map((s, i) => {
